@@ -1,0 +1,9 @@
+
+.heading { color: #4CAF50;text-align: center; margin-bottom: 20px; } 
+     #intro { font-style: italic; text-align: center; margin-bottom: 30px; }
+      .container { display: flex; justify-content: space-around; align-items: flex-start; gap: 20px; padding: 20px; background-color: #babeac; border-radius: 8px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); }
+       .subject, .topic { flex: 1; padding: 15px; border: 1px solid #0e87e9; border-radius: 5px; }
+        .subject h2, .topic h3 { color:#94121b; margin-top: 0; }
+         .subject ul { list-style-type: none; padding: 0; }
+          .subject ul li { margin-bottom: 5px; }
+           .topic p { line-height: 1.6; }
